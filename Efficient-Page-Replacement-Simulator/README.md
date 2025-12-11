@@ -62,7 +62,8 @@ Sparsh Gupta (12415691)
 Lakshya Pandey (12408450)
 Kushagra Chouhan (12408848)
 
-## 📝 License
+## 📝  License
 
 This project is for educational purposes.
+
 
